@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orthosquare Dental Plans - Smile More, Pay Less</title>
+    <link rel="stylesheet" href="style.css?v=4">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg-image">
+            <img src="images/hero.png" alt="Protecting Tooth">
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Smile More, Pay Less</h1>
+                <div class="hero-badge">With Dental Plans Starting at ₹299</div>
+                <p>Curated plans for families, kids & adults. Affordable care. Premium protection.</p>
+                <div class="hero-actions">
+                    <button class="btn btn-orange" onclick="openModal()">Know More</button>
+                    <button class="btn btn-orange" onclick="openModal()">Take Expert Opinion</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plans Section -->
+    <section class="plans" id="plans">
+        <div class="container">
+            <h2 class="section-title text-white">Choose The Right Plan For You And Your Family</h2>
+            <p class="section-subtitle text-white">Affordable, Comprehensive Care Tailored to Your Needs – All Available
+                for Easy Online Purchase!</p>
+
+            <div class="plans-grid">
+                <!-- Solo Smile Plan -->
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <div class="badge-toothbrush"></div>
+                        <div class="badge-worth"><span class="worth-label">WORTH</span><span class="worth-amount">₹
+                                5,000</span></div>
+                        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=400&auto=format&fit=crop"
+                            alt="Solo Smile">
+                    </div>
+                    <div class="plan-body">
+                        <h3 class="plan-title">Solo Smile Plan</h3>
+                        <div class="plan-price">₹249<span>/year</span></div>
+                        <p class="plan-covered">No. of person(s) covered: 1</p>
+                        <ul class="plan-features">
+                            <li>Ultrasonic teeth cleaning</li>
+                            <li>Ultrasonic teeth polishing</li>
+                            <li>Unlimited & Free Check-ups & Consultation</li>
+                            <li>Unlimited intra oral x-rays</li>
+                            <li>5% off on prescribed treatment*</li>
+                        </ul>
+                        <div class="plan-actions">
+                            <button class="btn btn-orange btn-block" onclick="openModal('Solo Smile Plan')">Buy Plan via
+                                Razorpay<br><small>@ Just ₹249</small></button>
+                            <a href="#" class="reserve-link" onclick="openModal('Solo Smile Plan')">Reserve Spot & Pay
+                                ₹399 later</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Family Dental Plan -->
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <div class="badge-toothbrush"></div>
+                        <div class="badge-worth"><span class="worth-label">WORTH</span><span class="worth-amount">₹
+                                18,000</span></div>
+                        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=400&auto=format&fit=crop"
+                            alt="Family Dental">
+                    </div>
+                    <div class="plan-body">
+                        <h3 class="plan-title">Family Dental Plan</h3>
+                        <div class="plan-price">₹649<span>/year</span></div>
+                        <p class="plan-covered">No. of person(s) covered: 2 ADT + 2 KDS</p>
+                        <ul class="plan-features">
+                            <li>Ultrasonic teeth cleaning</li>
+                            <li>Ultrasonic teeth polishing</li>
+                            <li>Unlimited & Free Check-ups</li>
+                            <li>Unlimited & Free Consultation</li>
+                            <li>Unlimited intra oral x-rays</li>
+                        </ul>
+                        <div class="plan-actions">
+                            <button class="btn btn-orange btn-block" onclick="openModal('Family Dental Plan')">Buy Plan
+                                via Razorpay<br><small>@ Just ₹649</small></button>
+                            <a href="#" class="reserve-link" onclick="openModal('Family Dental Plan')">Reserve Spot &
+                                Pay ₹799 later</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dental Implant Plus Plan -->
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <div class="badge-toothbrush"></div>
+                        <div class="badge-worth"><span class="worth-label">WORTH</span><span class="worth-amount">₹
+                                10,000</span></div>
+                        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=400&auto=format&fit=crop"
+                            alt="Dental Implant">
+                    </div>
+                    <div class="plan-body">
+                        <h3 class="plan-title">Dental Implant Plus Plan</h3>
+                        <div class="plan-price">₹799<span>/year</span></div>
+                        <p class="plan-covered">No. of person(s) covered: 1</p>
+                        <ul class="plan-features">
+                            <li>Ultrasonic teeth cleaning</li>
+                            <li>Ultrasonic teeth polishing</li>
+                            <li>Unlimited & Free Check-ups & Consultation</li>
+                            <li>Unlimited intra oral x-rays</li>
+                            <li>Flat ₹5000 OFF on Dental Implants</li>
+                        </ul>
+                        <div class="plan-actions">
+                            <button class="btn btn-orange btn-block" onclick="openModal('Dental Implant Plus Plan')">Buy
+                                Plan via Razorpay<br><small>@ Just ₹799</small></button>
+                            <a href="#" class="reserve-link" onclick="openModal('Dental Implant Plus Plan')">Reserve
+                                Spot & Pay ₹999 later</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- KiddieGrin Plan -->
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <div class="badge-toothbrush"></div>
+                        <div class="badge-worth"><span class="worth-label">WORTH</span><span class="worth-amount">₹
+                                15,000</span></div>
+                        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=400&auto=format&fit=crop"
+                            alt="KiddieGrin">
+                    </div>
+                    <div class="plan-body">
+                        <h3 class="plan-title">KiddieGrin Plan</h3>
+                        <div class="plan-price">₹1999<span>/year</span></div>
+                        <p class="plan-covered">No. of person(s) covered: 1</p>
+                        <ul class="plan-features">
+                            <li>Ultrasonic teeth cleaning & polishing</li>
+                            <li>Unlimited & Free Check-ups & Consultation</li>
+                            <li>Unlimited intra oral x-rays</li>
+                            <li>10% additional discount on Braces & Aligners*</li>
+                            <li>Fluoride Varnish worth ₹10k included</li>
+                        </ul>
+                        <div class="plan-actions">
+                            <button class="btn btn-orange btn-block" onclick="openModal('KiddieGrin Plan')">Buy Plan via
+                                Razorpay<br><small>@ Just ₹1999</small></button>
+                            <a href="#" class="reserve-link" onclick="openModal('KiddieGrin Plan')">Reserve Spot & Pay
+                                ₹2499 later</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Aligner Dental Plus Plan -->
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <div class="badge-toothbrush"></div>
+                        <div class="badge-worth"><span class="worth-label">WORTH</span><span class="worth-amount">₹
+                                9,000</span></div>
+                        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=400&auto=format&fit=crop"
+                            alt="Aligner Dental">
+                    </div>
+                    <div class="plan-body">
+                        <h3 class="plan-title">Aligner Dental Plus Plan</h3>
+                        <div class="plan-price">₹499<span>/year</span></div>
+                        <p class="plan-covered">No. of person(s) covered: 1</p>
+                        <ul class="plan-features">
+                            <li>Ultrasonic teeth cleaning</li>
+                            <li>Ultrasonic teeth polishing</li>
+                            <li>Unlimited & Free Check-ups & Consultation</li>
+                            <li>Unlimited intra oral x-rays</li>
+                            <li>Flat ₹3500 OFF or 10% OFF on Aligners</li>
+                        </ul>
+                        <div class="plan-actions">
+                            <button class="btn btn-orange btn-block" onclick="openModal('Aligner Dental Plus Plan')">Buy
+                                Plan via Razorpay<br><small>@ Just ₹499</small></button>
+                            <a href="#" class="reserve-link" onclick="openModal('Aligner Dental Plus Plan')">Reserve
+                                Spot & Pay ₹549 later</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Braces Dental Plus Plan -->
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <div class="badge-toothbrush"></div>
+                        <div class="badge-worth"><span class="worth-label">WORTH</span><span class="worth-amount">₹
+                                9,000</span></div>
+                        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=400&auto=format&fit=crop"
+                            alt="Braces Dental">
+                    </div>
+                    <div class="plan-body">
+                        <h3 class="plan-title">Braces Dental Plus Plan</h3>
+                        <div class="plan-price">₹499<span>/year</span></div>
+                        <p class="plan-covered">No. of person(s) covered: 1</p>
+                        <ul class="plan-features">
+                            <li>Ultrasonic teeth cleaning</li>
+                            <li>Ultrasonic teeth polishing</li>
+                            <li>Unlimited & Free Check-ups & Consultation</li>
+                            <li>Unlimited intra oral x-rays</li>
+                            <li>Flat ₹3500 OFF or 10% OFF on Braces</li>
+                        </ul>
+                        <div class="plan-actions">
+                            <button class="btn btn-orange btn-block" onclick="openModal('Braces Dental Plus Plan')">Buy
+                                Plan via Razorpay<br><small>@ Just ₹499</small></button>
+                            <a href="#" class="reserve-link" onclick="openModal('Braces Dental Plus Plan')">Reserve Spot
+                                & Pay ₹549 later</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Smile Design Plus Plan -->
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <div class="badge-toothbrush"></div>
+                        <div class="badge-worth"><span class="worth-label">WORTH</span><span class="worth-amount">₹
+                                9,000</span></div>
+                        <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=400&auto=format&fit=crop"
+                            alt="Smile Design">
+                    </div>
+                    <div class="plan-body">
+                        <h3 class="plan-title">Smile Design Plus Plan</h3>
+                        <div class="plan-price">₹499<span>/year</span></div>
+                        <p class="plan-covered">No. of person(s) covered: 1</p>
+                        <ul class="plan-features">
+                            <li>Ultrasonic teeth cleaning</li>
+                            <li>Ultrasonic teeth polishing</li>
+                            <li>Unlimited & Free Check-ups & Consultation</li>
+                            <li>Unlimited intra oral x-rays</li>
+                            <li>Flat ₹3500 OFF or 10% OFF on Smile Design</li>
+                        </ul>
+                        <div class="plan-actions">
+                            <button class="btn btn-orange btn-block" onclick="openModal('Smile Design Plus Plan')">Buy
+                                Plan via Razorpay<br><small>@ Just ₹499</small></button>
+                            <a href="#" class="reserve-link" onclick="openModal('Smile Design Plus Plan')">Reserve Spot
+                                & Pay ₹549 later</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div> <!-- End of plans-grid -->
+
+            <div class="mt-50 mb-0 text-center w-full">
+                <p class="text-white opacity-9 font-sm" style="font-weight: 500; letter-spacing: 0.3px;">
+                    *This offer/discount cannot be clubbed with any other plans & is valid for one-time use only
+                </p>
+            </div>
+        </div> <!-- End of container -->
+    </section>
+
+    <!-- Explore Plans Table Section -->
+    <section class="explore-plans">
+        <div class="container">
+            <h2 class="section-title text-center section-title-blue">Explore
+                Comprehensive Dental Plans</h2>
+            <div class="table-responsive">
+                <table class="plans-table">
+                    <thead>
+                        <tr>
+                            <th width="30%">Orthosquare Dental Plans</th>
+                            <th width="70%">Features</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <strong>Solo Smile Plan</strong><br>
+                                <span class="offer-text">Offer is valid for one year from the Date of Purchase</span>
+                            </td>
+                            <td>
+                                <ul>
+                                    <li>Ultrasonic teeth-cleaning once a year</li>
+                                    <li>Ultrasonic teeth-polishing once a year</li>
+                                    <li>Unlimited Free Check-ups all round the year</li>
+                                    <li>Unlimited Free consultation all round the year</li>
+                                    <li>Unlimited intra-oral x-rays</li>
+                                    <li>Get an additional 5% off on prescribed treatment</li>
+                                    <li>This plan covers one adult</li>
+                                    <li>Priced at Rs. 399 or discounted at Rs. 249 available via online purchase only
+                                    </li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>Family Dental Plan</strong><br>
+                                <span class="offer-text">Offer is valid for one year from the Date of Purchase</span>
+                            </td>
+                            <td>
+                                <ul>
+                                    <li>One-time teeth cleaning per person per year</li>
+                                    <li>One-time teeth polishing per person per year</li>
+                                    <li>Unlimited Free Check-ups all round the year</li>
+                                    <li>Unlimited Free consultation all round the year</li>
+                                    <li>Unlimited intra-oral x-rays</li>
+                                    <li>This plan covers upto 4 people: 2 adults and 2 children (6-14 years)</li>
+                                    <li>Priced at Rs. 799 or discounted at Rs. 649 available via online purchase only
+                                    </li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>KiddieGrin Plan</strong><br>
+                                <span class="offer-text">Offer is valid for one year from the Date of Purchase</span>
+                            </td>
+                            <td>
+                                <ul>
+                                    <li>One-time teeth cleaning per year</li>
+                                    <li>One-time teeth polishing per year</li>
+                                    <li>Unlimited Free Check-ups all round the year</li>
+                                    <li>Unlimited Free consultation all round the year</li>
+                                    <li>Unlimited intra-oral x-rays</li>
+                                    <li>Fluoride Varnish worth ₹10k included for strong teeth</li>
+                                    <li>Additional 10% off on Braces and Aligners</li>
+                                    <li>This plan covers one child (aged 6-14 years)</li>
+                                    <li>Priced at Rs. 2499 or discounted at Rs. 1999 available via online purchase only
+                                    </li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>Aligner Dental Plus Plan</strong><br>
+                                <span class="offer-text">Offer is valid for one year from the Date of Purchase</span>
+                            </td>
+                            <td>
+                                <ul>
+                                    <li>Ultrasonic teeth-cleaning once a year</li>
+                                    <li>Ultrasonic teeth-polishing once a year</li>
+                                    <li>Unlimited Free Check-ups all round the year</li>
+                                    <li>Unlimited Free consultation all round the year</li>
+                                    <li>Unlimited intra-oral x-rays</li>
+                                    <li>Flat Rs. 3500 off or 10% off on Aligners - whichever is higher!</li>
+                                    <li>This plan covers one adult</li>
+                                    <li>Priced at Rs. 549 or discounted at Rs. 499 available via online purchase only
+                                    </li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>Braces Dental Plus Plan</strong><br>
+                                <span class="offer-text">Offer is valid for one year from the Date of Purchase</span>
+                            </td>
+                            <td>
+                                <ul>
+                                    <li>Ultrasonic teeth-cleaning once a year</li>
+                                    <li>Ultrasonic teeth-polishing once a year</li>
+                                    <li>Unlimited Free Check-ups all round the year</li>
+                                    <li>Unlimited Free consultation all round the year</li>
+                                    <li>Unlimited intra-oral x-rays</li>
+                                    <li>Flat Rs. 3500 off or 10% off on Braces - whichever is higher!</li>
+                                    <li>This plan covers one adult</li>
+                                    <li>Priced at Rs. 549 or discounted at Rs. 499 available via online purchase only
+                                    </li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>Smile Design Plus Plan</strong><br>
+                                <span class="offer-text">Offer is valid for one year from the Date of Purchase</span>
+                            </td>
+                            <td>
+                                <ul>
+                                    <li>Ultrasonic teeth-cleaning once a year</li>
+                                    <li>Ultrasonic teeth-polishing once a year</li>
+                                    <li>Unlimited Free Check-ups all round the year</li>
+                                    <li>Unlimited Free consultation all round the year</li>
+                                    <li>Unlimited intra-oral x-rays</li>
+                                    <li>Flat Rs. 3500 off or 10% off on Smile Makeover - whichever is higher!</li>
+                                    <li>This plan covers one adult</li>
+                                    <li>Priced at Rs. 549 or discounted at Rs. 499 available via online purchase only
+                                    </li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>Dental Implant Plus Plan</strong><br>
+                                <span class="offer-text">Offer is valid for one year from the Date of Purchase</span>
+                            </td>
+                            <td>
+                                <ul>
+                                    <li>Ultrasonic teeth-cleaning once a year</li>
+                                    <li>Ultrasonic teeth-polishing once a year</li>
+                                    <li>Unlimited Free Check-ups all round the year</li>
+                                    <li>Unlimited Free consultation all round the year</li>
+                                    <li>Unlimited intra-oral x-rays</li>
+                                    <li>Flat Rs. 5000 OFF on Dental Implants - Biggest ever discount on Implants</li>
+                                    <li>This plan covers one adult</li>
+                                    <li>Priced at Rs. 999 or discounted at Rs. 799 available via online purchase only
+                                    </li>
+                                </ul>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="ribbon-banner">
+                <div class="ribbon-content">
+                    <h3 class="ribbon-title"
+                        style="font-size: 1.3rem; font-weight: 800; color: white; margin: 0; line-height: 1.4;">The Best
+                        Dental Care Is Just a Click Away –<br>Buy Your Plan Today!</h3>
+                    <button class="btn btn-orange"
+                        style="border-radius: 8px; padding: 12px 30px; font-weight: 700; font-size: 1.1rem; box-shadow: 0 4px 10px rgba(0,0,0,0.25);"
+                        onclick="openModal()">SECURE YOUR PLAN</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Four Steps -->
+    <section class="steps blue-bg">
+        <div class="container text-center">
+            <p class="subtitle text-white step-subtitle"
+                style="font-weight: 300; font-size: 1.1rem; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px; opacity: 0.9;">
+                How
+                Orthosquare's Subscription Plans Work</p>
+            <h2 class="section-title text-white mb-50"
+                style="font-size: 2.8rem; font-weight: 800; letter-spacing: -1px; margin-bottom: 60px;">Four Simple
+                Steps Towards A Better Dental
+                Care</h2>
+
+            <div class="steps-process">
+                <div class="step-item text-white">
+                    <div class="roman-icon">
+                        <div class="roman-bar"></div>
+                    </div>
+                    <h3 class="text-white">Choose Your Plan</h3>
+                    <p class="text-white font-sm opacity-9">Select the dental plan that best
+                        suits your needs from our range of options.</p>
+                </div>
+
+                <svg class="step-arrow" viewBox="0 0 100 50">
+                    <path d="M0,50 Q50,0 100,50" fill="none" stroke="white" stroke-width="2" stroke-dasharray="6,6"
+                        opacity="0.6" />
+                    <polygon points="95,45 100,50 95,55" fill="white" opacity="0.6" />
+                </svg>
+
+                <div class="step-item text-white">
+                    <div class="roman-icon">
+                        <div class="roman-bar"></div>
+                        <div class="roman-bar"></div>
+                    </div>
+                    <h3 class="text-white">Complete Your Purchase</h3>
+                    <p class="text-white font-sm opacity-9">Once you've decided, purchase your
+                        plan easily and securely online.</p>
+                </div>
+
+                <svg class="step-arrow" viewBox="0 0 100 50">
+                    <path d="M0,50 Q50,0 100,50" fill="none" stroke="white" stroke-width="2" stroke-dasharray="6,6"
+                        opacity="0.6" />
+                    <polygon points="95,45 100,50 95,55" fill="white" opacity="0.6" />
+                </svg>
+
+                <div class="step-item text-white">
+                    <div class="roman-icon">
+                        <div class="roman-bar"></div>
+                        <div class="roman-bar"></div>
+                        <div class="roman-bar"></div>
+                    </div>
+                    <h3 class="text-white">Enjoy Complete Dental Care</h3>
+                    <p class="text-white font-sm opacity-9">Start enjoying the benefits of your
+                        plan, including unlimited check-ups, preventive treatments, and more!</p>
+                </div>
+
+                <svg class="step-arrow" viewBox="0 0 100 50">
+                    <path d="M0,50 Q50,0 100,50" fill="none" stroke="white" stroke-width="2" stroke-dasharray="6,6"
+                        opacity="0.6" />
+                    <polygon points="95,45 100,50 95,55" fill="white" opacity="0.6" />
+                </svg>
+
+                <div class="step-item text-white">
+                    <div class="roman-icon">
+                        <div class="roman-bar"></div>
+                        <div class="roman-bar"></div>
+                        <div class="roman-bar"></div>
+                        <div class="roman-bar"></div>
+                    </div>
+                    <h3 class="text-white">Visit us at your convenience</h3>
+                    <p class="text-white font-sm opacity-9">Schedule your appointments as per
+                        your convenience and experience top-notch dental care.</p>
+                </div>
+            </div>
+
+            <div class="mt-50">
+                <p class="text-white mb-15" style="font-size: 0.95rem; font-weight: 600; letter-spacing: 0px;">Smile
+                    More,
+                    Worry Less - Get Your Plan Now!</p>
+                <button class="btn btn-orange"
+                    style="padding: 14px 45px; font-weight: 800; font-size: 1.15rem; border-radius: 8px; box-shadow: 0px 5px 12px rgba(0,0,0,0.3);"
+                    onclick="openModal()">Unlock Your Plan</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages -->
+    <section class="advantages text-center">
+        <div class="container">
+            <h2 class="section-title section-title-blue"
+                style="text-transform: uppercase; font-weight: 800; font-size: 2.5rem; letter-spacing: -0.5px; color: #0076af;">
+                The Ultimate Dental Care
+                Advantage</h2>
+            <p class="subtitle font-md mb-50" style="color: #444; font-weight: 600; font-size: 1.25rem;">All
+                the Dental Perks You Need, Without the Stress of Hidden Fees or Unexpected Bills</p>
+
+            <div class="adv-grid-8">
+                <!-- Row 1 -->
+                <div class="adv-item-card">
+                    <div class="adv-icon">
+                        <img src="images/Smile.svg" alt="Smile Icon">
+                    </div>
+                    <div class="adv-title">Protect Your Smile, Every Day</div>
+                    <p>Keep your smile radiant and healthy without the worry of surprise expenses. Our plans ensure
+                        you're always covered with no last-minute stress.</p>
+                </div>
+                <div class="adv-item-card">
+                    <div class="adv-icon">
+                        <img src="images/Fit.svg" alt="Fit Icon">
+                    </div>
+                    <div class="adv-title">Care That Fits Your Life</div>
+                    <p>Feel secure knowing that expert help is just a call away, giving you peace of mind for both
+                        routine check-ups and any unexpected issues.</p>
+                </div>
+                <div class="adv-item-card">
+                    <div class="adv-icon">
+                        <img src="images/Family.svg" alt="Family Health Icon">
+                    </div>
+                    <div class="adv-title">Family Health Made Easy</div>
+                    <p>One plan covers everyone, making it simple and convenient to keep your entire family's smiles
+                        healthy and strong.</p>
+                </div>
+                <div class="adv-item-card">
+                    <div class="adv-icon">
+                        <img src="images/AFFORDABLE.svg" alt="Affordable Icon">
+                    </div>
+                    <div class="adv-title">Affordable Plans, Endless Smiles</div>
+                    <p>Our affordable plans make top-quality care accessible, so you can take control of your dental
+                        health without the burden of high costs.</p>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="adv-item-card">
+                    <div class="adv-icon">
+                        <img src="images/Dental.svg" alt="Dental Icon">
+                    </div>
+                    <div class="adv-title">Stay Ahead of Dental Problems</div>
+                    <p>With regular preventive care included, avoid painful, costly treatments by catching issues early.
+                        Enjoy a worry-free smile that reflects your health.</p>
+                </div>
+                <div class="adv-item-card">
+                    <div class="adv-icon">
+                        <img src="images/Face1.svg" alt="Confidence Icon">
+                    </div>
+                    <div class="adv-title">Confidence to Face Every Day</div>
+                    <p>From daily interactions to big moments, enjoy the confidence that comes with a well-cared-for
+                        smile, ready for whatever life brings.</p>
+                </div>
+                <div class="adv-item-card">
+                    <div class="adv-icon">
+                        <img src="images/Care.svg" alt="Expert Care Icon">
+                    </div>
+                    <div class="adv-title">Easy Access to Expert Care</div>
+                    <p>Skip the long waits and get fast access to dental professionals when you need them. Whether it's
+                        a routine check-up or a concern, our plans ensure you're attended.</p>
+                </div>
+                <div class="adv-item-card">
+                    <div class="adv-icon">
+                        <img src="images/ALL.svg" alt="All-Inclusive Icon">
+                    </div>
+                    <div class="adv-title">All-Inclusive Care for Every Need</div>
+                    <p>Whether it's routine check-ups or advanced treatments, our plans cover it all, ensuring you and
+                        your loved ones are always prepared for what's next.</p>
+                </div>
+            </div>
+
+            <div class="mt-60 text-center">
+                <p class="mb-40 font-bold" style="color: #333; font-size: 1.15rem;">Have Questions? Get in
+                    Touch to
+                    Learn More About Our Plans!</p>
+                <button class="btn btn-orange font-lg"
+                    style="padding: 14px 50px; border-radius: 8px; font-weight: 700; box-shadow: 0px 5px 12px rgba(0,0,0,0.3);"
+                    onclick="openModal()">Enquire Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="faqs">
+        <div class="container text-center">
+            <h2 class="section-title section-title-blue"
+                style="text-transform: uppercase; font-weight: 800; color: #0076af; letter-spacing: -1px; font-size: 2.8rem;">
+                CLARIFYING YOUR DOUBTS : FAQS</h2>
+
+            <div class="faq-grid">
+                <!-- Left Column -->
+                <div class="faq-col">
+                    <div class="faq-item">
+                        <div class="faq-question">What's included in Orthosquare's subscription plans? <span
+                                class="faq-plus">+</span></div>
+                        <div class="faq-answer">Our plans cover regular check-ups, cleanings, consultations, digital
+                            x-rays, and discounts on major treatments like braces and implants. Each plan is designed to
+                            keep your dental health in check all year round.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Do I need to visit the clinic regularly to benefit from the plan?
+                            <span class="faq-plus">+</span>
+                        </div>
+                        <div class="faq-answer">Regular visits are encouraged for optimal dental health, but you can
+                            book appointments as needed. Our plans ensure that you have the support whenever you require
+                            it.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">What if I need emergency dental care? <span class="faq-plus">+</span>
+                        </div>
+                        <div class="faq-answer">While our plans focus on preventive care, emergency support is
+                            available. Our team is here to ensure you're taken care of as quickly as possible.</div>
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div class="faq-col">
+                    <div class="faq-item">
+                        <div class="faq-question">Are the plans suitable for the entire family? <span
+                                class="faq-plus">+</span></div>
+                        <div class="faq-answer">Yes! Our plans are designed to cater to all ages, making it easy for
+                            families to keep their smiles healthy together.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">How do I sign up for the dental plan? <span class="faq-plus">+</span>
+                        </div>
+                        <div class="faq-answer">Signing up is simple! You can easily enroll online through our website,
+                            or contact our team to assist you in choosing the best plan for your needs.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Can I cancel my plan anytime? <span class="faq-plus">+</span></div>
+                        <div class="faq-answer">Our plans are designed for long-term care, and cancellation may depend
+                            on the terms agreed upon at sign-up. Please reach out to our team for any specific
+                            cancellation inquiries.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-70">
+                <p class="mb-30 font-bold" style="font-size: 1.15rem; color: #555; font-weight: 700;">Sure enough? Don't
+                    wait, choose
+                    your plan and start today</p>
+                <button class="btn btn-orange font-lg"
+                    style="padding: 14px 45px; font-weight: 800; font-size: 1.2rem; border-radius: 8px; box-shadow: 0px 5px 12px rgba(0,0,0,0.3);"
+                    onclick="openModal()">Purchase a Plan</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer CTA -->
+    <footer class="footer-cta ribbon-banner">
+        <div class="ribbon-content">
+            <div class="flex-1" style="max-width: 750px;">
+                <p>
+                    Your smile deserves the best care—without the stress of high dental bills.
+                    With our affordable dental plans, you get expert care, regular check-ups,
+                    and exclusive savings on advanced treatments. Whether you need
+                    routine cleaning or specialized procedures, we've got a plan tailored for
+                    you. Secure your oral health today and enjoy peace of mind knowing
+                    you're covered!
+                </p>
+            </div>
+            <div>
+                <button class="btn btn-orange"
+                    style="border-radius: 8px; padding: 12px 30px; font-weight: 700; font-size: 1.1rem; box-shadow: 0 4px 10px rgba(0,0,0,0.25);"
+                    onclick="openModal()">Select a Suitable Plan</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Form Modal -->
+    <div id="enquiryModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 class="modal-title">Get in Touch with AVMSmiles</h2>
+
+            <form id="enquiryForm">
+                <div class="form-group mb-25">
+                    <label for="planSelection">Selected Dental Plan</label>
+                    <select id="planSelection" name="planSelection" required class="form-select-custom">
+                        <option value="General Enquiry">General Enquiry / Not Sure</option>
+                        <option value="Solo Smile Plan">Solo Smile Plan</option>
+                        <option value="Family Dental Plan">Family Dental Plan</option>
+                        <option value="Dental Implant Plus Plan">Dental Implant Plus Plan</option>
+                        <option value="KiddieGrin Plan">KiddieGrin Plan</option>
+                        <option value="Aligner Dental Plus Plan">Aligner Dental Plus Plan</option>
+                        <option value="Braces Dental Plus Plan">Braces Dental Plus Plan</option>
+                        <option value="Smile Design Plus Plan">Smile Design Plus Plan</option>
+                    </select>
+                </div>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name" required
+                            pattern="[A-Za-z\s]+" title="Please enter a valid name (letters only).">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Mobile Number (WhatsApp preferred)</label>
+                        <input type="tel" id="phone" name="phone" placeholder="e.g. 9876543210" required
+                            pattern="[6-9][0-9]{9}"
+                            title="Please enter a valid 10-digit Indian mobile number starting with 6-9.">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="city">City / Area</label>
+                        <input type="text" id="city" name="city" placeholder="e.g. Andheri, Mumbai" required>
+                    </div>
+                    <div class="form-group" style="grid-column: span 2;">
+                        <label for="pincode">PIN Code</label>
+                        <input type="text" id="pincode" name="pincode" placeholder="e.g. 400001" required
+                            pattern="[0-9]{6}" title="Please enter a valid 6-digit PIN code.">
+                    </div>
+                </div>
+
+                <div class="form-terms">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">I agree to be contacted by AVMSmiles regarding my enquiry and accept the <a
+                            href="#" style="color:#555; text-decoration:underline;">Terms & Privacy Policy</a>.</label>
+                </div>
+
+                <button type="submit" class="btn btn-red btn-block" id="submitBtn">Submit</button>
+                <div id="formMessage" class="form-message"></div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js?v=2"></script>
+</body>
+
+</html>
